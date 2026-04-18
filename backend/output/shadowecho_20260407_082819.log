@@ -1,0 +1,7 @@
+08:28:19 [INFO    ] shadowecho — [Onion] DISPATCHED V7 Search for: database leak
+08:28:19 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Ahmia
+08:28:21 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Torch
+08:28:23 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Ahmia Mirror
+08:28:25 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSHTTPSConnection object at 0x0000023D988441A0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /search/?q=database+leak
+08:28:31 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSHTTPSConnection object at 0x0000023D98795BD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /search/?q=database+leak
+08:28:42 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSHTTPSConnection object at 0x0000023D98796C10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /search/?q=database+leak

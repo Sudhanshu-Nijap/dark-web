@@ -1,0 +1,58 @@
+09:06:29 [INFO    ] shadowecho_tor — 🔍 Probing Tor on port 9150...
+09:06:44 [INFO    ] shadowecho_tor — ✅ Success! ShadowEcho routed through Tor port 9150
+09:06:44 [INFO    ] verify_youtube — DISPATCHING ShadowEcho V8 Mission: 'youtube'
+09:06:44 [INFO    ] shadowecho — [Onion] DISPATCHED V7 Search for: youtube
+09:06:44 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Ahmia
+09:06:47 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSConnection object at 0x0000029C0B25FD90>: Failed to establish a new connection: 0xf6: Unknown error')': /search/?q=youtube
+09:06:51 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSConnection object at 0x0000029C0B25FED0>: Failed to establish a new connection: 0xf6: Unknown error')': /search/?q=youtube
+09:06:57 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSConnection object at 0x0000029C0B257230>: Failed to establish a new connection: 0xf6: Unknown error')': /search/?q=youtube
+09:06:59 [ERROR   ] shadowecho_tor — GET http://juhanurmihxlp77nkq76vuj3cy2y4w3h6yofum6th73howbqwkh7i failed: SOCKSHTTPConnectionPool(host='juhanurmihxlp77nkq76vuj3cy2y4w3h6yofum6th73howbqwkh7id.onion', port=80): Max retries exceeded with url: /search/?q=youtube (Caused by NewConnectionError('<urllib3.contrib.socks.SOCKSConnection object at 0x0000029C0B2569E0>: Failed to establish a new connection: 0xf6: Unknown error'))
+09:06:59 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Torch
+09:07:01 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSConnection object at 0x0000029C0B16F410>: Failed to establish a new connection: 0xf6: Unknown error')': /search/?q=youtube
+09:07:05 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSConnection object at 0x0000029C0B16EC30>: Failed to establish a new connection: 0xf6: Unknown error')': /search/?q=youtube
+09:07:11 [WARNING ] urllib3.connectionpool — Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.contrib.socks.SOCKSConnection object at 0x0000029C0B16E8D0>: Failed to establish a new connection: 0xf6: Unknown error')': /search/?q=youtube
+09:07:13 [ERROR   ] shadowecho_tor — GET http://xmh57jrknzkhv6yhzmvp4z3d2yydn4y67yqz2z4y66p5d5d6t7n62 failed: SOCKSHTTPConnectionPool(host='xmh57jrknzkhv6yhzmvp4z3d2yydn4y67yqz2z4y66p5d5d6t7n62dyd.onion', port=80): Max retries exceeded with url: /search/?q=youtube (Caused by NewConnectionError('<urllib3.contrib.socks.SOCKSConnection object at 0x0000029C0B2F0170>: Failed to establish a new connection: 0xf6: Unknown error'))
+09:07:13 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Ahmia Mirror
+09:07:20 [INFO    ] shadowecho — [Onion] ✅ Pillar Ahmia Mirror yielded 0 records
+09:07:20 [INFO    ] shadowecho — [Onion] Reactivating Systematic Mirror Crawling Pillar...
+09:07:20 [INFO    ] shadowecho — [Onion] ▶ Target: market (market) — http://prmdbx5wbs3opfiacbqk64jz5ydvu35x7tggezudgsqis5lke3e2cpyd.onion
+09:07:20 [INFO    ] shadowecho — [Onion]   Path: /
+09:07:30 [ERROR   ] shadowecho_tor — GET http://prmdbx5wbs3opfiacbqk64jz5ydvu35x7tggezudgsqis5lke3e2c failed: Session.request() got an unexpected keyword argument 'tor'
+09:07:30 [WARNING ] shadowecho — [Onion]   No response for http://prmdbx5wbs3opfiacbqk64jz5ydvu35x7tggezudgsqis5lke3e2cpyd.onion/
+09:07:30 [INFO    ] shadowecho — [Onion] ▶ Target: breach_forum_mirror (forum_mybb) — http://darknet2kkzbwiw5xmcy2cee77cv3k2tm2mx4yiho2ocxvvvlmpeauyd.onion
+09:07:30 [INFO    ] shadowecho — [Onion]   Path: /
+09:07:37 [ERROR   ] shadowecho_tor — GET http://darknet2kkzbwiw5xmcy2cee77cv3k2tm2mx4yiho2ocxvvvlmpea failed: Session.request() got an unexpected keyword argument 'tor'
+09:07:37 [WARNING ] shadowecho — [Onion]   No response for http://darknet2kkzbwiw5xmcy2cee77cv3k2tm2mx4yiho2ocxvvvlmpeauyd.onion/
+09:07:37 [INFO    ] shadowecho — [Onion] ▶ Target: dread (dread) — http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion
+09:07:37 [INFO    ] shadowecho — [Onion]   Path: /
+09:07:47 [ERROR   ] shadowecho_tor — GET http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf failed: Session.request() got an unexpected keyword argument 'tor'
+09:07:47 [WARNING ] shadowecho — [Onion]   No response for http://santat7kpllt6iyvqbr7q4amdv6dzrh6paatvyrzl7ry3zm72zigf4ad.onion/
+09:07:47 [INFO    ] shadowecho — [Onion] ▶ Target: generic (generic) — http://mbrlkbtq5jonaqkurjwmxftytyn2ethqvbxfu4rgjbkkknndqwae6byd.onion
+09:07:47 [INFO    ] shadowecho — [Onion]   Path: /
+09:07:57 [ERROR   ] shadowecho_tor — GET http://mbrlkbtq5jonaqkurjwmxftytyn2ethqvbxfu4rgjbkkknndqwae6 failed: Session.request() got an unexpected keyword argument 'tor'
+09:07:57 [WARNING ] shadowecho — [Onion]   No response for http://mbrlkbtq5jonaqkurjwmxftytyn2ethqvbxfu4rgjbkkknndqwae6byd.onion/
+09:07:57 [INFO    ] shadowecho — [Onion] ▶ Target: market (market) — http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion
+09:07:57 [INFO    ] shadowecho — [Onion]   Path: /
+09:08:09 [ERROR   ] shadowecho_tor — GET http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b failed: Session.request() got an unexpected keyword argument 'tor'
+09:08:09 [WARNING ] shadowecho — [Onion]   No response for http://rnsm777cdsjrsdlbs4v5qoeppu3px6sb2igmh53jzrx7ipcrbjz5b2ad.onion/
+09:08:09 [INFO    ] shadowecho — [Onion] ▶ Target: market (market) — https://47glxkuxyayqrvugfumgsblrdagvrah7gttfscgzn56eyss5wg3uvmqd.onion
+09:08:09 [INFO    ] shadowecho — [Onion]   Path: /
+09:08:24 [ERROR   ] shadowecho_tor — GET https://47glxkuxyayqrvugfumgsblrdagvrah7gttfscgzn56eyss5wg3u failed: Session.request() got an unexpected keyword argument 'tor'
+09:08:24 [WARNING ] shadowecho — [Onion]   No response for https://47glxkuxyayqrvugfumgsblrdagvrah7gttfscgzn56eyss5wg3uvmqd.onion/
+09:08:24 [INFO    ] shadowecho — [Onion] ▶ Target: market (market) — http://hellccam72ck3wajux74nordnnx6aoj5odun2bqnt6vggfz5nca4noyd.onion
+09:08:24 [INFO    ] shadowecho — [Onion]   Path: /
+09:08:28 [ERROR   ] shadowecho_tor — GET http://hellccam72ck3wajux74nordnnx6aoj5odun2bqnt6vggfz5nca4n failed: Session.request() got an unexpected keyword argument 'tor'
+09:08:28 [WARNING ] shadowecho — [Onion]   No response for http://hellccam72ck3wajux74nordnnx6aoj5odun2bqnt6vggfz5nca4noyd.onion/
+09:08:28 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'youtube' in r/netsec...
+09:08:33 [INFO    ] shadowecho — [Reddit] r/netsec: 25 posts
+09:08:33 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'youtube' in r/cybersecurity...
+09:08:38 [INFO    ] shadowecho — [Reddit] r/cybersecurity: 25 posts
+09:08:38 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'youtube' in r/hacking...
+09:08:44 [INFO    ] shadowecho — [Reddit] r/hacking: 25 posts
+09:08:44 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'youtube' in r/darknet...
+09:08:50 [INFO    ] shadowecho — [Reddit] r/darknet: 25 posts
+09:08:50 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'youtube' in r/privacy...
+09:08:56 [INFO    ] shadowecho — [Reddit] r/privacy: 25 posts
+09:08:56 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'youtube' in r/LeaksDBD...
+09:09:00 [INFO    ] shadowecho — [Reddit] r/LeaksDBD: 25 posts
+09:09:00 [INFO    ] shadowecho — [Reddit] Total: 150 posts

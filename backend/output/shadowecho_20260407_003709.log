@@ -1,0 +1,23 @@
+00:37:09 [INFO    ] shadowecho_tor — 🔍 Probing Tor on port 9150...
+00:37:19 [INFO    ] shadowecho_tor — ✅ Success! ShadowEcho routed through Tor port 9150
+00:37:19 [INFO    ] shadowecho — [Onion] DISPATCHED V7 Search for: hdfc
+00:37:19 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Ahmia
+00:37:19 [ERROR   ] shadowecho_tor — GET http://juhanurmihxlp77nkq76vuj3cy2y4w3h6yofum6th73howbqwkh7i failed: Session.request() got an unexpected keyword argument 'tor'
+00:37:19 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Torch
+00:37:19 [ERROR   ] shadowecho_tor — GET http://xmh57jrknzkhv6yhzmvp4z3d2yydn4y67yqz2z4y66p5d5d6t7n62 failed: Session.request() got an unexpected keyword argument 'tor'
+00:37:19 [INFO    ] shadowecho — [Onion] Probing V7 Discovery Pillar: Ahmia Mirror
+00:37:19 [ERROR   ] shadowecho_tor — GET https://ahmia.fi/search/?q=hdfc failed: Session.request() got an unexpected keyword argument 'tor'
+00:37:19 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'hdfc' in r/netsec...
+00:37:23 [INFO    ] shadowecho — [Reddit] r/netsec: 0 posts
+00:37:23 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'hdfc' in r/cybersecurity...
+00:37:27 [WARNING ] shadowecho — [Reddit] r/cybersecurity error: 500 Server Error: Internal Server Error for url: https://www.reddit.com/r/cybersecurity/search.json?q=hdfc&restrict_sr=1&sort=new&limit=25
+00:37:27 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'hdfc' in r/hacking...
+00:37:30 [INFO    ] shadowecho — [Reddit] r/hacking: 0 posts
+00:37:30 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'hdfc' in r/darknet...
+00:37:33 [INFO    ] shadowecho — [Reddit] r/darknet: 0 posts
+00:37:33 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'hdfc' in r/privacy...
+00:37:36 [INFO    ] shadowecho — [Reddit] r/privacy: 0 posts
+00:37:36 [INFO    ] shadowecho — [Reddit] Searching mission keyword 'hdfc' in r/LeaksDBD...
+00:37:40 [INFO    ] shadowecho — [Reddit] r/LeaksDBD: 0 posts
+00:37:40 [INFO    ] shadowecho — [Reddit] Total: 0 posts
+00:37:40 [INFO    ] shadowecho — [Pastebin] Searching for mission keyword: hdfc

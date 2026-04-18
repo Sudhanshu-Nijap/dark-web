@@ -1,0 +1,142 @@
+{
+  "name": "ShadowEcho_Intelligence_Pipeline",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "threat",
+        "options": {}
+      },
+      "name": "Webhook_Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        100,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://backend:8000/scrape",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "query",
+              "value": "={{ $node[\"Webhook_Trigger\"].json[\"body\"][\"query\"] }}"
+            }
+          ]
+        }
+      },
+      "name": "Trigger_Scraper",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        300,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "number": [
+            {
+              "value1": "={{ $json[\"risk_score\"] }}",
+              "operation": "larger",
+              "value2": 70
+            }
+          ]
+        }
+      },
+      "name": "High_Risk_Check",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 1,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://discord.com/api/webhooks/1484964725736476674/lGsDM8EWfQ9AKiL7eC0lA0jz2CxtMyIa3EPKfTInx-GH6VNQjYZZfXSU0npPQc8voKoT",
+        "content": "🚨 **ShadowEcho Alert** 🚨\nThreat: {{ $json[\"title\"] }}\nCategory: {{ $json[\"threat_category\"] }}\nRisk: {{ $json[\"risk_score\"] }}\nOrganization: {{ $node[\"Webhook_Trigger\"].json[\"body\"][\"organization\"] }}"
+      },
+      "name": "Discord_Alert",
+      "type": "n8n-nodes-base.discord",
+      "typeVersion": 1,
+      "position": [
+        700,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://gateway:5000/api/threats/internal/store",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "title",
+              "value": "={{ $json[\"title\"] }}"
+            },
+            {
+              "name": "threat_category",
+              "value": "={{ $json[\"threat_category\"] }}"
+            }
+          ]
+        }
+      },
+      "name": "Store_Threat",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [
+        700,
+        400
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook_Trigger": {
+      "main": [
+        [
+          {
+            "node": "Trigger_Scraper",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trigger_Scraper": {
+      "main": [
+        [
+          {
+            "node": "High_Risk_Check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "High_Risk_Check": {
+      "main": [
+        [
+          {
+            "node": "Discord_Alert",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Store_Threat",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

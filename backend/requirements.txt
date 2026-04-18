@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+stem
+pymongo
+redis
+celery
+langdetect
+nltk
+pydantic
+python-dotenv
+cryptography
+pydantic-settings
+uvloop
+httpx
+socksio
